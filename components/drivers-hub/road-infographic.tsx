@@ -53,12 +53,9 @@ export default function RoadInfographic() {
           {/* Right content column (D) */}
           <div className="flex flex-1 flex-col justify-between p-7 sm:p-10">
             <div>
-              <div className="flex items-center justify-between gap-4">
-                <div className="flex items-center gap-3">
-                  <Steering className="h-5 w-5 text-forest-800" aria-hidden="true" />
-                  <h3 className="text-2xl font-medium tracking-[-0.025em] text-forest-950 sm:text-3xl">Drivers</h3>
-                </div>
-                <span className="text-[12px] font-medium text-forest-700">01</span>
+              <div className="flex items-center gap-3">
+                <Steering className="h-5 w-5 text-forest-800" aria-hidden="true" />
+                <h3 className="text-2xl font-medium tracking-[-0.025em] text-forest-950 sm:text-3xl">Drivers</h3>
               </div>
 
               <ul className="mt-6 grid gap-5 sm:grid-cols-3">
@@ -94,12 +91,9 @@ export default function RoadInfographic() {
           {/* Left content column (DH) */}
           <div className="flex flex-1 flex-col justify-between p-7 sm:p-10">
             <div>
-              <div className="flex items-center justify-between gap-4">
-                <div className="flex items-center gap-3">
-                  <ShieldCheck className="h-5 w-5 text-mint-300" aria-hidden="true" />
-                  <h3 className="text-2xl font-medium tracking-[-0.025em] text-white sm:text-3xl">Our platform</h3>
-                </div>
-                <span className="text-[12px] font-medium text-mint-300">02</span>
+              <div className="flex items-center gap-3">
+                <ShieldCheck className="h-5 w-5 text-mint-300" aria-hidden="true" />
+                <h3 className="text-2xl font-medium tracking-[-0.025em] text-white sm:text-3xl">Our platform</h3>
               </div>
 
               <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-white/80">
@@ -160,14 +154,11 @@ export default function RoadInfographic() {
           {/* Right content column (TC) */}
           <div className="flex flex-1 flex-col justify-between p-7 sm:p-10">
             <div>
-              <div className="flex items-center justify-between gap-4">
-                <div className="flex items-center gap-3">
-                  <Building2 className="h-5 w-5 text-forest-800" aria-hidden="true" />
-                  <h3 className="text-2xl font-medium tracking-[-0.025em] text-forest-950 sm:text-3xl">
-                    Transport Companies
-                  </h3>
-                </div>
-                <span className="text-[12px] font-medium text-forest-700">03</span>
+              <div className="flex items-center gap-3">
+                <Building2 className="h-5 w-5 text-forest-800" aria-hidden="true" />
+                <h3 className="text-2xl font-medium tracking-[-0.025em] text-forest-950 sm:text-3xl">
+                  Transport Companies
+                </h3>
               </div>
 
               <ul className="mt-6 grid gap-5 sm:grid-cols-3">

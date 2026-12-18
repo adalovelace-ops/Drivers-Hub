@@ -22,8 +22,8 @@ export function Hero() {
   return (
     <section id="top" className="relative isolate flex min-h-[100svh] overflow-hidden bg-neutral-950 text-white">
       <img
-        src="/images/hero-truck-eu.jpg"
-        alt="European truck driver standing beside a white and forest-green European semi-truck overlooking an Alpine highway"
+        src="/images/hero-eu-highway.jpg"
+        alt="European truck driver standing beside a white and forest-green European semi-truck on a flat European motorway"
         className="absolute inset-0 -z-20 h-full w-full object-cover object-[74%_center]"
         fetchPriority="high"
       />

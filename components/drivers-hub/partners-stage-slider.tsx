@@ -74,10 +74,7 @@ export default function PartnersStageSlider() {
         {/* Left overlapping frosted editorial panel (matches reference overlap) */}
         <div className="relative z-20 -mt-14 w-[92%] bg-white/95 p-6 text-forest-950 shadow-[0_24px_60px_-24px_rgba(0,0,0,0.55)] backdrop-blur-md sm:absolute sm:left-0 sm:top-8 sm:mt-0 sm:w-[54%] sm:p-7">
           <div key={active.id} className="animate-in fade-in-0 duration-700">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-forest-700">
-              0{index + 1} / 0{SLIDES.length}
-            </p>
-            <h3 className="mt-2.5 text-2xl font-semibold leading-[1.1] tracking-[-0.025em] text-forest-950 sm:text-[1.75rem]">
+            <h3 className="text-2xl font-semibold leading-[1.1] tracking-[-0.025em] text-forest-950 sm:text-[1.75rem]">
               {active.title}
             </h3>
             <p className="mt-3 text-[14px] leading-relaxed text-forest-900/80">{active.text}</p>

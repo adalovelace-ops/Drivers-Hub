@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "3d-ui": {
+      "commit": "65ee05ebada115b56f09981271188e5a31868344",
+      "computedHash": "855b4aa9dcb22030e306a420438a168846b57a7b2f24307b8562822393a86ffb",
+      "skillPath": "plugins/agentic-awesome-skills/skills/design-it/3d-ui/SKILL.md",
+      "source": "sickn33/agentic-awesome-skills",
+      "sourceType": "github"
+    },
+    "design-taste-frontend": {
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "computedHash": "b10eab0a9684cd09cf34c31ef04a3bf530a5f4404422f9c520d42372d670c7fc",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "221ca2ca90b6df76718e14ba60e00266eefb4fd1",
+      "computedHash": "1c297cff32187c23b6e4717b8abbec197739b4bac36256ce97afba782a0a5e5f",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
